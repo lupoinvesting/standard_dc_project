@@ -5,8 +5,7 @@ from pathlib import Path
 CONFIG_PATH = Path(__file__).parent.parent / "config.json"
 
 class GeneralValidator(BaseModel):
-    # log_level: Literal["DEBUG", "INFO", "WARNING", "ERROR", "CRITICAL"]
-    version: str
+    test: str
 
 
 
